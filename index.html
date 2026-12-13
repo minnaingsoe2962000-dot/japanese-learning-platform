@@ -1,0 +1,460 @@
+
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10101c">
+<title>⚡ MIN Japanese</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #10101c;
+  color: #f5f5fa;
+  line-height: 1.6;
+}
+
+header {
+  padding: 20px;
+  background: #171727;
+  border-bottom: 1px solid #292943;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #a78bfa;
+}
+
+.logo span {
+  color: white;
+}
+
+.tagline {
+  color: #aaaac0;
+  font-size: 12px;
+}
+
+nav {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-top: 16px;
+}
+
+nav button {
+  border: 1px solid #383850;
+  background: #222238;
+  color: white;
+  padding: 9px 15px;
+  border-radius: 9px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+nav button.active,
+.primary {
+  background: #7955e8;
+  border-color: #7955e8;
+  color: white;
+}
+
+main {
+  max-width: 850px;
+  margin: auto;
+  padding: 22px 16px 60px;
+}
+
+.hero {
+  padding: 28px 20px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #29204d, #171d39);
+  margin-bottom: 22px;
+}
+
+.hero h1 {
+  font-size: 29px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  color: #c5c3d8;
+}
+
+.card {
+  background: #1b1b2c;
+  border: 1px solid #303047;
+  border-radius: 15px;
+  padding: 18px;
+  margin-bottom: 17px;
+}
+
+h2 {
+  font-size: 20px;
+  margin-bottom: 13px;
+}
+
+h3 {
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+p {
+  color: #c2c2d1;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #44445e;
+  border-radius: 10px;
+  background: #11111e;
+  color: white;
+  margin: 10px 0;
+  font-size: 15px;
+}
+
+button {
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.action {
+  border: none;
+  padding: 12px 17px;
+  border-radius: 9px;
+  background: #7955e8;
+  color: white;
+  margin-top: 8px;
+}
+
+.secondary {
+  border: 1px solid #555572;
+  background: #28283d;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 9px;
+  margin: 5px 3px 5px 0;
+}
+
+.video {
+  width: 100%;
+  aspect-ratio: 16/9;
+  border: 0;
+  border-radius: 12px;
+  margin-top: 12px;
+  background: #080810;
+}
+
+.sentence {
+  padding: 14px;
+  border-radius: 10px;
+  background: #25253a;
+  margin-top: 10px;
+}
+
+.japanese {
+  font-size: 19px;
+  color: #c4a7ff;
+  font-weight: bold;
+}
+
+.reading {
+  color: #69d5e9;
+  font-size: 14px;
+}
+
+.translation {
+  margin-top: 5px;
+}
+
+.word {
+  display: inline-block;
+  background: #30254d;
+  color: #d4c2ff;
+  border-radius: 7px;
+  padding: 5px 10px;
+  margin: 4px;
+}
+
+.page {
+  display: none;
+}
+
+.page.active {
+  display: block;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #77778e;
+  border-top: 1px solid #292943;
+  font-size: 13px;
+}
+
+.small {
+  font-size: 12px;
+  color: #9292a9;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">⚡ MIN <span>Japanese</span></div>
+  <div class="tagline">Learn Japanese • Burmese • English</div>
+
+  <nav>
+    <button class="active" onclick="showPage('home',this)">Home</button>
+    <button onclick="showPage('shadowing',this)">Shadowing</button>
+    <button onclick="showPage('vocabulary',this)">Vocabulary</button>
+    <button onclick="showPage('grammar',this)">Grammar</button>
+  </nav>
+</header>
+
+<main>
+
+<section id="home" class="page active">
+
+  <div class="hero">
+    <h1>日本語を楽しく学ぼう！ ⚡</h1>
+    <p>ဂျပန်စာကို နားထောင်၊ ဖတ်၊ ပြောပြီး လွယ်လွယ်ကူကူ လေ့လာကြမယ်။</p>
+  </div>
+
+  <div class="card">
+    <h2>⚡ Welcome to MIN Japanese</h2>
+    <p>
+      YouTube ဗီဒီယိုများကို အသုံးပြုပြီး
+      ဂျပန်စာလေ့လာနိုင်မယ့် သင့်ရဲ့ ကိုယ်ပိုင် Learning Platform ပါ။
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>🎬 YouTube Learning</h2>
+    <p>လေ့လာချင်တဲ့ YouTube ဗီဒီယို Link ကို ထည့်ပါ။</p>
+
+    <input id="youtubeLink"
+      type="url"
+      placeholder="Paste YouTube video link here">
+
+    <button class="action" onclick="loadVideo()">
+      Load Video
+    </button>
+
+    <div id="videoArea"></div>
+  </div>
+
+  <div class="card">
+    <h2>📚 Start Learning</h2>
+    <p>Shadowing နဲ့ ဂျပန်စကားပြောလေ့ကျင့်ပါ။</p>
+    <button class="action"
+      onclick="showPage('shadowing',document.querySelectorAll('nav button')[1])">
+      Start Shadowing →
+    </button>
+  </div>
+
+</section>
+
+<section id="shadowing" class="page">
+
+  <div class="card">
+    <h2>🎧 Japanese Shadowing</h2>
+    <p>ဂျပန်စာဝါကျကို နားထောင်ပြီး လိုက်ပြောကြည့်ပါ။</p>
+  </div>
+
+  <div class="card">
+    <h3>Sentence 01</h3>
+    <div class="japanese">今日はいい天気ですね。</div>
+    <div class="reading">きょうは いい てんき ですね。</div>
+    <p class="translation">ဒီနေ့ ရာသီဥတု သာယာတယ်နော်။</p>
+    <button class="action" onclick="speak('今日はいい天気ですね。')">
+      🔊 Listen
+    </button>
+  </div>
+
+  <div class="card">
+    <h3>Sentence 02</h3>
+    <div class="japanese">日本語を勉強しています。</div>
+    <div class="reading">にほんごを べんきょうしています。</div>
+    <p class="translation">ဂျပန်စာ လေ့လာနေပါတယ်။</p>
+    <button class="action" onclick="speak('日本語を勉強しています。')">
+      🔊 Listen
+    </button>
+  </div>
+
+  <div class="card">
+    <h3>Sentence 03</h3>
+    <div class="japanese">毎日練習しましょう。</div>
+    <div class="reading">まいにち れんしゅうしましょう。</div>
+    <p class="translation">နေ့တိုင်း လေ့ကျင့်ကြရအောင်။</p>
+    <button class="action" onclick="speak('毎日練習しましょう。')">
+      🔊 Listen
+    </button>
+  </div>
+
+</section>
+
+<section id="vocabulary" class="page">
+
+  <div class="card">
+    <h2>📖 Japanese Vocabulary</h2>
+    <p>နေ့စဉ်သုံး ဂျပန်ဝေါဟာရများ</p>
+  </div>
+
+  <div class="card">
+    <div class="word">勉強（べんきょう）</div>
+    <p>စာလေ့လာခြင်း / Study</p>
+    <button class="secondary" onclick="speak('勉強')">🔊 Listen</button>
+  </div>
+
+  <div class="card">
+    <div class="word">健康（けんこう）</div>
+    <p>ကျန်းမာရေး / Health</p>
+    <button class="secondary" onclick="speak('健康')">🔊 Listen</button>
+  </div>
+
+  <div class="card">
+    <div class="word">整理する（せいりする）</div>
+    <p>စီစဉ်သည်၊ ရှင်းလင်းသည် / Organize</p>
+    <button class="secondary" onclick="speak('整理する')">🔊 Listen</button>
+  </div>
+
+  <div class="card">
+    <div class="word">急ぐ（いそぐ）</div>
+    <p>အလျင်လိုသည် / Hurry</p>
+    <button class="secondary" onclick="speak('急ぐ')">🔊 Listen</button>
+  </div>
+
+  <div class="card">
+    <div class="word">大切（たいせつ）</div>
+    <p>အရေးကြီးသော / Important</p>
+    <button class="secondary" onclick="speak('大切')">🔊 Listen</button>
+  </div>
+
+</section>
+
+<section id="grammar" class="page">
+
+  <div class="card">
+    <h2>📝 Japanese Grammar</h2>
+    <p>N5 – N4 Grammar လေ့လာရန်</p>
+  </div>
+
+  <div class="card">
+    <h3>01. ～たいです</h3>
+    <div class="japanese">日本へ行きたいです。</div>
+    <div class="reading">にほんへ いきたいです。</div>
+    <p>ဂျပန်ကို သွားချင်ပါတယ်။</p>
+    <p class="small">Verb ます form မှ ます ဖြုတ်ပြီး たいです ထည့်ပါ။</p>
+  </div>
+
+  <div class="card">
+    <h3>02. ～てください</h3>
+    <div class="japanese">ちょっと待ってください。</div>
+    <div class="reading">ちょっと まってください。</div>
+    <p>ခဏလောက် စောင့်ပေးပါ။</p>
+    <p class="small">တစ်ခုခုလုပ်ပေးဖို့ ယဉ်ကျေးစွာ တောင်းဆိုရာမှာ သုံးပါတယ်။</p>
+  </div>
+
+  <div class="card">
+    <h3>03. ～ので</h3>
+    <div class="japanese">雨が降っているので、行きません。</div>
+    <div class="reading">あめが ふっているので、いきません。</div>
+    <p>မိုးရွာနေလို့ မသွားပါဘူး။</p>
+    <p class="small">အကြောင်းပြချက် ဖော်ပြရာမှာ သုံးပါတယ်။</p>
+  </div>
+
+</section>
+
+</main>
+
+<footer>
+  ⚡ MIN Japanese<br>
+  Learn Japanese Your Way.
+</footer>
+
+<script>
+
+function showPage(pageId, button) {
+  document.querySelectorAll('.page').forEach(page => {
+    page.classList.remove('active');
+  });
+
+  document.getElementById(pageId).classList.add('active');
+
+  document.querySelectorAll('nav button').forEach(btn => {
+    btn.classList.remove('active');
+  });
+
+  if (button) {
+    button.classList.add('active');
+  }
+}
+
+function speak(text) {
+  if (!('speechSynthesis' in window)) {
+    alert('Your browser does not support Japanese voice.');
+    return;
+  }
+
+  window.speechSynthesis.cancel();
+
+  const speech = new SpeechSynthesisUtterance(text);
+  speech.lang = 'ja-JP';
+  speech.rate = 0.85;
+
+  window.speechSynthesis.speak(speech);
+}
+
+function loadVideo() {
+  const input = document.getElementById('youtubeLink').value.trim();
+
+  let videoId = '';
+
+  try {
+    const url = new URL(input);
+
+    if (url.hostname.includes('youtu.be')) {
+      videoId = url.pathname.slice(1);
+    } else if (url.hostname.includes('youtube.com')) {
+      if (url.pathname === '/watch') {
+        videoId = url.searchParams.get('v') || '';
+      } else if (url.pathname.startsWith('/shorts/')) {
+        videoId = url.pathname.split('/')[2] || '';
+      } else if (url.pathname.startsWith('/embed/')) {
+        videoId = url.pathname.split('/')[2] || '';
+      }
+    }
+  } catch (error) {
+    alert('မှန်ကန်တဲ့ YouTube Link ထည့်ပေးပါ။');
+    return;
+  }
+
+  if (!/^[a-zA-Z0-9_-]{11}$/.test(videoId)) {
+    alert('YouTube Video Link ကို ပြန်စစ်ပေးပါ။');
+    return;
+  }
+
+  document.getElementById('videoArea').innerHTML =
+    '<iframe class="video" src="https://www.youtube-nocookie.com/embed/' +
+    videoId +
+    '" allowfullscreen title="YouTube video"></iframe>';
+}
+
+</script>
+
+</body>
+</html>
